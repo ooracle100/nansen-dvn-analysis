@@ -1,0 +1,268 @@
+{
+    "generated_at": "2026-02-06T14:55:00.000Z",
+    "methodology": "KNOWN_OAPS_ONLY_WITH_VOLUME",
+    "total_nansen_transactions": 74380,
+    "total_volume_usd": 18226185246.47,
+    "known_oapp_coverage_pct": 90.1,
+    "narrative": "EMERGING_CHAIN_ALPHA",
+    "volume_breakdown": [
+        {
+            "symbol": "USDT0",
+            "address": "0x6c96de32cea08842dcc4058c14d3aaad7fa41dee",
+            "tx_count": 41908,
+            "decoded": 39844,
+            "tokens": 16942670958.96,
+            "volume_usd": 16942670958.96,
+            "share_pct": 92.96
+        },
+        {
+            "symbol": "UsdtOFT",
+            "address": "0x1f748c76de468e9d11bd340fa9d5cbadf315dfb0",
+            "tx_count": 10442,
+            "decoded": 10436,
+            "tokens": 917498378.29,
+            "volume_usd": 917498378.29,
+            "share_pct": 5.03
+        },
+        {
+            "symbol": "NAV",
+            "address": "0xa15d5c95b7c0eecac06f673ad390ad6066705af7",
+            "tx_count": 905,
+            "decoded": 905,
+            "tokens": 216086511.90,
+            "volume_usd": 216086511.90,
+            "share_pct": 1.19
+        },
+        {
+            "symbol": "REKT",
+            "address": "0x7130e2563974219f3dd152575c7468d7c2ad0d96",
+            "tx_count": 2213,
+            "decoded": 2213,
+            "tokens": 77094296295.27,
+            "volume_usd": 77094296.30,
+            "share_pct": 0.42
+        },
+        {
+            "symbol": "XAUt0",
+            "address": "0xb9c2321bb7d0db468f570d10a424d1cc8efd696c",
+            "tx_count": 2656,
+            "decoded": 2425,
+            "tokens": 24208.06,
+            "volume_usd": 70203363.90,
+            "share_pct": 0.39,
+            "note": "Tether Gold @ $2,900/oz"
+        },
+        {
+            "symbol": "ALLO",
+            "address": "0x032d86656db142138ac97d2c5c4e3766e8c0482d",
+            "tx_count": 3581,
+            "decoded": 3581,
+            "tokens": 4089960.48,
+            "volume_usd": 1431486.17,
+            "share_pct": 0.01,
+            "note": "AI/ML Network — aligns with Nansen's 2026 AI pivot"
+        },
+        {
+            "symbol": "ACU",
+            "address": "0x6ef2ffb38d64afe18ce782da280b300e358cfeaf",
+            "tx_count": 5310,
+            "decoded": 5310,
+            "tokens": 8001673.02,
+            "volume_usd": 1200250.95,
+            "share_pct": 0.01,
+            "note": "DePIN infrastructure"
+        }
+    ],
+    "verified_oapps": [
+        {
+            "rank": 1,
+            "address": "0x6c96de32cea08842dcc4058c14d3aaad7fa41dee",
+            "chain": "ethereum",
+            "verified_identity": "USDT0 OAdapterUpgradeable",
+            "asset": "USDT0 (Tether Omnichain)",
+            "tx_count": 41908,
+            "volume_usd": 16942670958.96,
+            "share_pct": 56.4,
+            "verification_source": "Etherscan"
+        },
+        {
+            "rank": 2,
+            "address": "0x1f748c76de468e9d11bd340fa9d5cbadf315dfb0",
+            "chain": "ethereum",
+            "verified_identity": "UsdtOFT",
+            "asset": "USDT OFT",
+            "tx_count": 10442,
+            "volume_usd": 917498378.29,
+            "share_pct": 14.0,
+            "verification_source": "Etherscan"
+        },
+        {
+            "rank": 3,
+            "address": "0x032d86656db142138ac97d2c5c4e3766e8c0482d",
+            "chain": "base",
+            "verified_identity": "Allora (ALLO)",
+            "asset": "ALLO (AI/ML Network)",
+            "tx_count": 3581,
+            "volume_usd": 1431486.17,
+            "share_pct": 4.8,
+            "verification_source": "BaseScan",
+            "strategic_note": "AI infrastructure — aligns with Nansen's 2026 AI pivot"
+        },
+        {
+            "rank": 4,
+            "address": "0x6ef2ffb38d64afe18ce782da280b300e358cfeaf",
+            "chain": "bsc",
+            "verified_identity": "AcuOFT",
+            "asset": "ACU (Acurast DePIN)",
+            "tx_count": 2881,
+            "volume_usd": 1200250.95,
+            "share_pct": 3.9,
+            "verification_source": "BscScan"
+        },
+        {
+            "rank": 5,
+            "address": "0xb9c2321bb7d0db468f570d10a424d1cc8efd696c",
+            "chain": "ethereum",
+            "verified_identity": "XAUt0 OAdapterUpgradeable",
+            "asset": "XAUt0 (Tether Gold Omnichain)",
+            "tx_count": 2656,
+            "volume_usd": 70203363.90,
+            "share_pct": 3.6,
+            "verification_source": "Etherscan"
+        },
+        {
+            "rank": 6,
+            "address": "0xc5fed7c8ccc75d8a72b601a66dffd7a489073f0b",
+            "chain": "base",
+            "verified_identity": "AcuOFT",
+            "asset": "ACU (Acurast DePIN)",
+            "tx_count": 2429,
+            "share_pct": 3.3,
+            "verification_source": "BaseScan"
+        },
+        {
+            "rank": 7,
+            "address": "0x7130e2563974219f3dd152575c7468d7c2ad0d96",
+            "chain": "ethereum",
+            "verified_identity": "RektOFTAdapter",
+            "asset": "REKT",
+            "tx_count": 2213,
+            "volume_usd": 77094296.30,
+            "share_pct": 3.0,
+            "verification_source": "Etherscan"
+        },
+        {
+            "rank": 9,
+            "address": "0xa15d5c95b7c0eecac06f673ad390ad6066705af7",
+            "chain": "bera",
+            "verified_identity": "NAVFinance",
+            "asset": "NAV (DeFi Yield)",
+            "tx_count": 905,
+            "volume_usd": 216086511.90,
+            "share_pct": 1.2,
+            "verification_source": "BeraScan"
+        }
+    ],
+    "chain_breakdown": {
+        "established": [
+            {
+                "chain": "ethereum",
+                "tx_count": 58371,
+                "share_pct": 78.5
+            },
+            {
+                "chain": "base",
+                "tx_count": 8934,
+                "share_pct": 12.0
+            },
+            {
+                "chain": "bsc",
+                "tx_count": 4625,
+                "share_pct": 6.2
+            },
+            {
+                "chain": "polygon",
+                "tx_count": 1018,
+                "share_pct": 1.4
+            },
+            {
+                "chain": "bera",
+                "tx_count": 553,
+                "share_pct": 0.7
+            }
+        ],
+        "emerging": [
+            {
+                "chain": "peaq",
+                "tx_count": 379,
+                "category": "DePIN L1"
+            },
+            {
+                "chain": "sonic",
+                "tx_count": 322,
+                "category": "L2"
+            },
+            {
+                "chain": "mantle",
+                "tx_count": 137,
+                "category": "L2"
+            },
+            {
+                "chain": "ink",
+                "tx_count": 18,
+                "category": "L2"
+            },
+            {
+                "chain": "unichain",
+                "tx_count": 12,
+                "category": "L2"
+            },
+            {
+                "chain": "arbitrum",
+                "tx_count": 11,
+                "category": "L2"
+            }
+        ]
+    },
+    "top_dvn_partners": [
+        {
+            "name": "LayerZero Labs",
+            "tx_count": 57476
+        },
+        {
+            "name": "Canary",
+            "tx_count": 8743
+        },
+        {
+            "name": "Nethermind",
+            "tx_count": 5521
+        },
+        {
+            "name": "Luganodes",
+            "tx_count": 4799
+        },
+        {
+            "name": "Google",
+            "tx_count": 3090
+        },
+        {
+            "name": "StablecoinX",
+            "tx_count": 2882
+        },
+        {
+            "name": "Stargate",
+            "tx_count": 2816
+        },
+        {
+            "name": "Horizen",
+            "tx_count": 2626
+        }
+    ],
+    "pitch_narrative": {
+        "headline": "$18.2B Secured: Nansen DVN protecting institutional-grade cross-chain volume",
+        "key_insight": "DVN data is forward-looking infrastructure intelligence",
+        "volume_highlight": "USDT0 alone: $16.9B | Total coverage: 90.1%",
+        "allora_signal": "AI/ML network (#3 on OApp list) aligns with Nansen 2026 AI pivot",
+        "meta_insight": "Nansen sits on data nobody else is analyzing"
+    }
+}

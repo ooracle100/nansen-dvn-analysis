@@ -1,0 +1,59 @@
+{
+  "methodology": "KNOWN_OAPS_ONLY",
+  "total_transactions": 74380,
+  "known_oapp_txs": 67015,
+  "unknown_oapp_txs": 7365,
+  "decoded": 64714,
+  "total_volume_usd": 18226185246.471653,
+  "by_type": {
+    "COMPOSE": 10617,
+    "STANDARD_OFT": 60259,
+    "EXTENDED": 3497,
+    "NO_PAYLOAD": 2,
+    "LEGACY_OFT_V1": 5
+  },
+  "by_symbol": {
+    "USDT0": {
+      "txs": 41908,
+      "decoded": 39844,
+      "tokens": 16942670958.96039,
+      "usd": 16942670958.96039
+    },
+    "UsdtOFT": {
+      "txs": 10442,
+      "decoded": 10436,
+      "tokens": 917498378.2889085,
+      "usd": 917498378.2889085
+    },
+    "NAV": {
+      "txs": 905,
+      "decoded": 905,
+      "tokens": 216086511.90312368,
+      "usd": 216086511.90312368
+    },
+    "REKT": {
+      "txs": 2213,
+      "decoded": 2213,
+      "tokens": 77094296295.27412,
+      "usd": 77094296.29527408
+    },
+    "XAUt0": {
+      "txs": 2656,
+      "decoded": 2425,
+      "tokens": 24208.05651799999,
+      "usd": 70203363.90220003
+    },
+    "ALLO": {
+      "txs": 3581,
+      "decoded": 3581,
+      "tokens": 4089960.4806969995,
+      "usd": 1431486.1682439453
+    },
+    "ACU": {
+      "txs": 5310,
+      "decoded": 5310,
+      "tokens": 8001673.023408008,
+      "usd": 1200250.9535111985
+    }
+  }
+}

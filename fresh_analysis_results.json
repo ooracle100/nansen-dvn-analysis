@@ -1,0 +1,197 @@
+{
+  "generated_at": "2026-02-06T01:38:07.379Z",
+  "methodology": "ZERO_ASSUMPTION",
+  "total_nansen_transactions": 74380,
+  "top_oapps": [
+    {
+      "address": "0x6c96de32cea08842dcc4058c14d3aaad7fa41dee",
+      "token_symbol": "UNKNOWN",
+      "tx_count": 41908
+    },
+    {
+      "address": "0x1f748c76de468e9d11bd340fa9d5cbadf315dfb0",
+      "token_symbol": "UNKNOWN",
+      "tx_count": 10442
+    },
+    {
+      "address": "0x032d86656db142138ac97d2c5c4e3766e8c0482d",
+      "token_symbol": "UNKNOWN",
+      "tx_count": 3581
+    },
+    {
+      "address": "0x6ef2ffb38d64afe18ce782da280b300e358cfeaf",
+      "token_symbol": "UNKNOWN",
+      "tx_count": 2881
+    },
+    {
+      "address": "0xb9c2321bb7d0db468f570d10a424d1cc8efd696c",
+      "token_symbol": "UNKNOWN",
+      "tx_count": 2656
+    },
+    {
+      "address": "0xc5fed7c8ccc75d8a72b601a66dffd7a489073f0b",
+      "token_symbol": "UNKNOWN",
+      "tx_count": 2429
+    },
+    {
+      "address": "0x7130e2563974219f3dd152575c7468d7c2ad0d96",
+      "token_symbol": "UNKNOWN",
+      "tx_count": 2213
+    },
+    {
+      "address": "0x20482b0b4d9d8f60d3ab432b92f4c4b901a0d10c",
+      "token_symbol": "UNKNOWN",
+      "tx_count": 1743
+    },
+    {
+      "address": "0xa15d5c95b7c0eecac06f673ad390ad6066705af7",
+      "token_symbol": "UNKNOWN",
+      "tx_count": 905
+    },
+    {
+      "address": "0x4ad11f4d6b4626e426fbe88e8f1c78f469ca33be",
+      "token_symbol": "UNKNOWN",
+      "tx_count": 880
+    }
+  ],
+  "top_dvn_partners": [
+    {
+      "address": "0x589dedbd617e0cbcb916a9223f4d1300c294236b",
+      "name": "LayerZero Labs",
+      "tx_count": 57476
+    },
+    {
+      "address": "0x554833698ae0fb22ecc90b01222903fd62ca4b47",
+      "name": "Canary",
+      "tx_count": 8743
+    },
+    {
+      "address": "0xa0af56164f02bdf9d75287ee77c568889f11d5f2",
+      "name": "Luganodes",
+      "tx_count": 4799
+    },
+    {
+      "address": "0xd56e4eab23cb81f43168f9f45211eb027b9ac7cc",
+      "name": "Google",
+      "tx_count": 3090
+    },
+    {
+      "address": "0x247624e2143504730aec22912ed41f092498bef2",
+      "name": "Nethermind",
+      "tx_count": 2887
+    },
+    {
+      "address": "0xfa9ba83c102283958b997adc8b44ed3a3cdb5dda",
+      "name": "StablecoinX",
+      "tx_count": 2882
+    },
+    {
+      "address": "0xa7b5189bca84cd304d8553977c7c614329750d99",
+      "name": "Nethermind",
+      "tx_count": 2634
+    },
+    {
+      "address": "0x06559ee34d85a88317bf0bfe307444116c631b67",
+      "name": "Stargate",
+      "tx_count": 2225
+    },
+    {
+      "address": "0xfd6865c841c2d64565562fcc7e05e619a30615f0",
+      "name": "LayerZero Labs",
+      "tx_count": 1743
+    },
+    {
+      "address": "0x439264fb87581a70bb6d7befd16b636521b0ad2d",
+      "name": "Horizen",
+      "tx_count": 1743
+    },
+    {
+      "address": "0xa4fe5a5b9a846458a70cd0748228aed3bf65c2cd",
+      "name": "Canary",
+      "tx_count": 883
+    },
+    {
+      "address": "0x380275805876ff19055ea900cdb2b46a94ecf20d",
+      "name": "Horizen",
+      "tx_count": 883
+    },
+    {
+      "address": "0x25e0e650a78e6304a3983fc4b7ffc6544b1beea6",
+      "name": "Omnicat",
+      "tx_count": 872
+    },
+    {
+      "address": "0x5b6735c66d97479ccd18294fc96b3084ecb2fa3f",
+      "name": "Canary",
+      "tx_count": 740
+    },
+    {
+      "address": "0x31f748a368a893bdb5abb67ec95f232507601a73",
+      "name": "Stargate",
+      "tx_count": 591
+    }
+  ],
+  "chain_breakdown": [
+    {
+      "chain": "ethereum",
+      "tx_count": 58371,
+      "avg_latency_seconds": 349.2
+    },
+    {
+      "chain": "base",
+      "tx_count": 8934,
+      "avg_latency_seconds": 74.9
+    },
+    {
+      "chain": "bsc",
+      "tx_count": 4625,
+      "avg_latency_seconds": 41.5
+    },
+    {
+      "chain": "polygon",
+      "tx_count": 1018,
+      "avg_latency_seconds": 1800.2
+    },
+    {
+      "chain": "bera",
+      "tx_count": 553,
+      "avg_latency_seconds": 67.2
+    },
+    {
+      "chain": "peaq",
+      "tx_count": 379,
+      "avg_latency_seconds": 257.3
+    },
+    {
+      "chain": "sonic",
+      "tx_count": 322,
+      "avg_latency_seconds": 765
+    },
+    {
+      "chain": "mantle",
+      "tx_count": 137,
+      "avg_latency_seconds": 24
+    },
+    {
+      "chain": "ink",
+      "tx_count": 18,
+      "avg_latency_seconds": 36.2
+    },
+    {
+      "chain": "unichain",
+      "tx_count": 12,
+      "avg_latency_seconds": 309.8
+    },
+    {
+      "chain": "arbitrum",
+      "tx_count": 11,
+      "avg_latency_seconds": 56.7
+    }
+  ],
+  "latency_stats": {
+    "transactions_with_data": 74373,
+    "avg_seconds": 315.5,
+    "min_seconds": 15,
+    "max_seconds": 1391983
+  }
+}

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="280" style="background:white">
+  <!-- Title -->
+  <text x="225" y="28" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1a1a2e">Nansen DVN Summary</text>
+  <text x="225" y="48" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#666">90-Day Analysis</text>
+  
+  <!-- Metrics Grid -->
+  <g transform="translate(25, 70)">
+    <!-- Row 1 -->
+    <rect x="0" y="0" width="190" height="70" fill="#f8f9fa" stroke="#e9ecef" rx="4"/>
+    <text x="95" y="30" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#1a1a2e">74,380</text>
+    <text x="95" y="52" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#666">Total Transactions</text>
+    
+    <rect x="210" y="0" width="190" height="70" fill="#f8f9fa" stroke="#e9ecef" rx="4"/>
+    <text x="305" y="30" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#1a1a2e">11</text>
+    <text x="305" y="52" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#666">Active Chains</text>
+    
+    <!-- Row 2 -->
+    <rect x="0" y="85" width="190" height="70" fill="#f8f9fa" stroke="#e9ecef" rx="4"/>
+    <text x="95" y="115" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#1a1a2e">56%</text>
+    <text x="95" y="137" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#666">USDT0 Share</text>
+    
+    <rect x="210" y="85" width="190" height="70" fill="#f8f9fa" stroke="#e9ecef" rx="4"/>
+    <text x="305" y="115" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#1a1a2e">8</text>
+    <text x="305" y="137" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#666">DVN Partners</text>
+  </g>
+  
+  <!-- Footer -->
+  <line x1="25" y1="245" x2="425" y2="245" stroke="#e9ecef"/>
+  <text x="225" y="265" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#999">@itz_tentebo | dvn-intelligence.vercel.app</text>
+</svg>

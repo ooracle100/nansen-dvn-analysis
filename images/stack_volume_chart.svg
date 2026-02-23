@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="500" style="background:white">
+  <!-- Title -->
+  <rect x="0" y="0" width="1000" height="50" fill="#1a1a2e"/>
+  <text x="40" y="32" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="white">Nansen DVN Stack Performance: Volume Secured</text>
+  <text x="960" y="32" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#94a3b8">90-Day Period</text>
+  
+  <!-- Y-axis labels (Stack names) - moved right for visibility -->
+  <text x="220" y="100" font-family="Arial, sans-serif" font-size="11" fill="#333" text-anchor="end" dominant-baseline="middle">Nansen + LZ Labs (USDT0)</text>
+  <text x="220" y="155" font-family="Arial, sans-serif" font-size="11" fill="#333" text-anchor="end" dominant-baseline="middle">Nansen + LZ Labs (UsdtOFT)</text>
+  <text x="220" y="210" font-family="Arial, sans-serif" font-size="11" fill="#333" text-anchor="end" dominant-baseline="middle">Nansen + LZ Labs (XAUt0)</text>
+  <text x="220" y="265" font-family="Arial, sans-serif" font-size="11" fill="#333" text-anchor="end" dominant-baseline="middle">Nansen + Canary (NAV)</text>
+  <text x="220" y="320" font-family="Arial, sans-serif" font-size="11" fill="#333" text-anchor="end" dominant-baseline="middle">Nansen + Canary (REKT)</text>
+  <text x="220" y="375" font-family="Arial, sans-serif" font-size="11" fill="#333" text-anchor="end" dominant-baseline="middle">Nansen + Canary + Luganodes (ALLO)</text>
+  
+  <!-- Bars (scaled: max width 650px for $16.94B) -->
+  <!-- USDT0: $16.94B = 650px -->
+  <rect x="230" y="85" width="650" height="28" fill="#1a1a2e"/>
+  <text x="890" y="103" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1a1a2e">$16.94B</text>
+  
+  <!-- UsdtOFT: $917M = 650 * (0.917/16.94) = 35px -->
+  <rect x="230" y="140" width="35" height="28" fill="#2e5a8c"/>
+  <text x="275" y="158" font-family="Arial, sans-serif" font-size="11" fill="#333">$917.5M</text>
+  
+  <!-- NAV: $216M = 650 * (0.216/16.94) = 8px (min 10px for visibility) -->
+  <rect x="230" y="195" width="12" height="28" fill="#3a7ca5"/>
+  <text x="250" y="213" font-family="Arial, sans-serif" font-size="11" fill="#333">$216.1M</text>
+  
+  <!-- REKT: $77M -->
+  <rect x="230" y="250" width="8" height="28" fill="#4b9cc5"/>
+  <text x="245" y="268" font-family="Arial, sans-serif" font-size="11" fill="#333">$77.1M</text>
+  
+  <!-- XAUt0: $70M -->
+  <rect x="230" y="305" width="8" height="28" fill="#5dbcd5"/>
+  <text x="245" y="323" font-family="Arial, sans-serif" font-size="11" fill="#333">$70.2M</text>
+  
+  <!-- Allora: $1.43M -->
+  <rect x="230" y="360" width="4" height="28" fill="#7ecce5"/>
+  <text x="240" y="378" font-family="Arial, sans-serif" font-size="11" fill="#333">$1.4M</text>
+  
+  <!-- X-axis scale -->
+  <line x1="230" y1="405" x2="880" y2="405" stroke="#e9ecef" stroke-width="1"/>
+  <text x="230" y="423" font-family="Arial, sans-serif" font-size="9" fill="#666">$0</text>
+  <text x="392" y="423" font-family="Arial, sans-serif" font-size="9" fill="#666">$4B</text>
+  <text x="555" y="423" font-family="Arial, sans-serif" font-size="9" fill="#666">$8B</text>
+  <text x="717" y="423" font-family="Arial, sans-serif" font-size="9" fill="#666">$12B</text>
+  <text x="880" y="423" font-family="Arial, sans-serif" font-size="9" fill="#666">$16B</text>
+  
+  <!-- Legend -->
+  <rect x="40" y="440" width="920" height="45" fill="#f8f9fa" stroke="#e9ecef"/>
+  <text x="60" y="458" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#666">KEY INSIGHT</text>
+  <text x="60" y="475" font-family="Arial, sans-serif" font-size="10" fill="#333">Nansen + LayerZero Labs stack secures 98% of volume ($17.9B). Tether infrastructure dominates (USDT0, UsdtOFT, XAUt0).</text>
+  
+  <!-- Footer -->
+  <text x="40" y="498" font-family="Arial, sans-serif" font-size="9" fill="#999">Source: dvn_intelligence.db | 74,380 transactions | @itz_tentebo</text>
+</svg>

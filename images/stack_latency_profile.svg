@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" style="background:white">
+  <!-- Title -->
+  <rect x="0" y="0" width="900" height="50" fill="#1a1a2e"/>
+  <text x="40" y="32" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="white">Nansen DVN Stack Profile: Latency vs Security</text>
+  <text x="860" y="32" text-anchor="end" font-family="Arial, sans-serif" font-size="11" fill="#94a3b8">90-Day Median</text>
+  
+  <!-- Column Headers -->
+  <rect x="30" y="60" width="840" height="30" fill="#f8f9fa" stroke="#e9ecef"/>
+  <text x="45" y="80" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#666">STACK</text>
+  <text x="280" y="80" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#666">PROFILE</text>
+  <text x="420" y="80" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#666">LATENCY (Seconds)</text>
+  <text x="750" y="80" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#666">VOLUME</text>
+  
+  <!-- Row 1: Nansen + Nethermind + StablecoinX (FAST) -->
+  <rect x="30" y="95" width="840" height="55" fill="#e8f5e9" stroke="#c8e6c9"/>
+  <text x="45" y="118" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#1a1a2e">Nansen + Nethermind + StablecoinX</text>
+  <text x="45" y="135" font-family="Arial, sans-serif" font-size="10" fill="#666">ACU (Acurast) | BSC</text>
+  <rect x="280" y="108" width="50" height="22" rx="3" fill="#2e7d32"/>
+  <text x="305" y="123" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="white">FAST</text>
+  <!-- Latency bar: 42s / 349s * 280px = 34px -->
+  <rect x="420" y="112" width="34" height="18" fill="#2e7d32"/>
+  <text x="460" y="125" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#2e7d32">42s</text>
+  <text x="755" y="125" font-family="Arial, sans-serif" font-size="11" fill="#333">$1.2M</text>
+  
+  <!-- Row 2: Nansen + Canary + Luganodes (FAST) -->
+  <rect x="30" y="155" width="840" height="55" fill="#e8f5e9" stroke="#c8e6c9"/>
+  <text x="45" y="178" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#1a1a2e">Nansen + Canary + Luganodes</text>
+  <text x="45" y="195" font-family="Arial, sans-serif" font-size="10" fill="#666">Allora (ALLO) | Base</text>
+  <rect x="280" y="168" width="50" height="22" rx="3" fill="#2e7d32"/>
+  <text x="305" y="183" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="white">FAST</text>
+  <!-- Latency bar: 75s / 349s * 280px = 60px -->
+  <rect x="420" y="172" width="60" height="18" fill="#388e3c"/>
+  <text x="486" y="185" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#388e3c">75s</text>
+  <text x="755" y="185" font-family="Arial, sans-serif" font-size="11" fill="#333">$1.4M</text>
+  
+  <!-- Row 3: Nansen + Canary (FAST) -->
+  <rect x="30" y="215" width="840" height="55" fill="#e8f5e9" stroke="#c8e6c9"/>
+  <text x="45" y="238" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#1a1a2e">Nansen + Canary</text>
+  <text x="45" y="255" font-family="Arial, sans-serif" font-size="10" fill="#666">ACU (Acurast) | Base</text>
+  <rect x="280" y="228" width="50" height="22" rx="3" fill="#2e7d32"/>
+  <text x="305" y="243" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="white">FAST</text>
+  <!-- Latency bar: 75s -->
+  <rect x="420" y="232" width="60" height="18" fill="#388e3c"/>
+  <text x="486" y="245" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#388e3c">75s</text>
+  <text x="755" y="245" font-family="Arial, sans-serif" font-size="11" fill="#333">$77M</text>
+  
+  <!-- Row 4: Nansen + LayerZero Labs (SECURE) -->
+  <rect x="30" y="275" width="840" height="55" fill="#e3f2fd" stroke="#bbdefb"/>
+  <text x="45" y="298" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#1a1a2e">Nansen + LayerZero Labs</text>
+  <text x="45" y="315" font-family="Arial, sans-serif" font-size="10" fill="#666">USDT0 | Ethereum</text>
+  <rect x="280" y="288" width="65" height="22" rx="3" fill="#1565c0"/>
+  <text x="312" y="303" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="white">SECURE</text>
+  <!-- Latency bar: 349s / 349s * 280px = 280px -->
+  <rect x="420" y="292" width="280" height="18" fill="#1565c0"/>
+  <text x="706" y="305" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#1565c0">349s</text>
+  <text x="755" y="305" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#1a1a2e">$16.94B</text>
+  
+  <!-- Row 5: Nansen + LZ Labs (UsdtOFT) -->
+  <rect x="30" y="335" width="840" height="55" fill="#e3f2fd" stroke="#bbdefb"/>
+  <text x="45" y="358" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#1a1a2e">Nansen + LayerZero Labs</text>
+  <text x="45" y="375" font-family="Arial, sans-serif" font-size="10" fill="#666">UsdtOFT | Ethereum</text>
+  <rect x="280" y="348" width="65" height="22" rx="3" fill="#1565c0"/>
+  <text x="312" y="363" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="white">SECURE</text>
+  <rect x="420" y="352" width="280" height="18" fill="#1976d2"/>
+  <text x="706" y="365" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#1976d2">349s</text>
+  <text x="755" y="365" font-family="Arial, sans-serif" font-size="11" fill="#333">$917M</text>
+  
+  <!-- Row 6: Nansen + LZ Labs (XAUt0) -->
+  <rect x="30" y="395" width="840" height="55" fill="#e3f2fd" stroke="#bbdefb"/>
+  <text x="45" y="418" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#1a1a2e">Nansen + LayerZero Labs</text>
+  <text x="45" y="435" font-family="Arial, sans-serif" font-size="10" fill="#666">XAUt0 (Tether Gold) | Ethereum</text>
+  <rect x="280" y="408" width="65" height="22" rx="3" fill="#1565c0"/>
+  <text x="312" y="423" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="white">SECURE</text>
+  <rect x="420" y="412" width="280" height="18" fill="#1e88e5"/>
+  <text x="706" y="425" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#1e88e5">349s</text>
+  <text x="755" y="425" font-family="Arial, sans-serif" font-size="11" fill="#333">$70M</text>
+  
+  <!-- Legend -->
+  <rect x="30" y="460" width="840" height="45" fill="#f8f9fa" stroke="#e9ecef"/>
+  <rect x="50" y="472" width="14" height="14" fill="#2e7d32"/>
+  <text x="70" y="484" font-family="Arial, sans-serif" font-size="10" fill="#333">FAST (42-75s): Optimized for speed. Used for DeFi, smaller assets.</text>
+  <rect x="430" y="472" width="14" height="14" fill="#1565c0"/>
+  <text x="450" y="484" font-family="Arial, sans-serif" font-size="10" fill="#333">SECURE (349s): Optimized for security. Used for high-value Tether infrastructure.</text>
+  
+  <!-- Footer -->
+  <text x="40" y="520" font-family="Arial, sans-serif" font-size="9" fill="#999">Source: dvn_intelligence.db | Latency = median confirmation time | @itz_tentebo</text>
+</svg>

@@ -1,0 +1,43 @@
+[
+  {
+    "address": "0xc5fed7c8ccc75d8a72b601a66dffd7a489073f0b",
+    "chain": "base",
+    "txs": 2429,
+    "status": "SUCCESS",
+    "name": "ACU",
+    "symbol": "ACU",
+    "decimals": 12
+  },
+  {
+    "address": "0x7130e2563974219f3dd152575c7468d7c2ad0d96",
+    "chain": "ethereum",
+    "txs": 2213,
+    "status": "METADATA_FAILED",
+    "name": null,
+    "symbol": null
+  },
+  {
+    "address": "0xa15d5c95b7c0eecac06f673ad390ad6066705af7",
+    "chain": "bera",
+    "txs": 905,
+    "status": "METADATA_FAILED",
+    "name": null,
+    "symbol": null
+  },
+  {
+    "address": "0x4ad11f4d6b4626e426fbe88e8f1c78f469ca33be",
+    "chain": "ethereum",
+    "txs": 880,
+    "status": "METADATA_FAILED",
+    "name": null,
+    "symbol": null
+  },
+  {
+    "address": "0x92db5a14a520eee59499261e83c27fa135f43bc8",
+    "chain": "base",
+    "txs": 250,
+    "status": "METADATA_FAILED",
+    "name": null,
+    "symbol": null
+  }
+]
